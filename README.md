@@ -1,11 +1,45 @@
-<div align="center">
+# Adhi Stories - AI Story & Art Weaver
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A sophisticated AI-powered application that weaves user-provided elements into structured narratives and generates thematic illustrations using Gemini.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **Story Generation:** Uses Gemini to create structured stories in multiple languages and genres.
+- **AI Art Weaver:** Generates 5 thematic illustrations for each story in various styles (Cartoon, Realistic, etc.).
+- **Text-to-Speech:** Listen to your stories with high-quality AI voices.
+- **Multilingual Support:** Supports 20+ languages including Hindi, Tamil, Spanish, and more.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
+- **Frontend:** React 19, TypeScript, Tailwind CSS
+- **AI Models:** 
+  - Story: `gemini-3-flash-preview`
+  - Images: `gemini-2.5-flash-image`
+  - Speech: `gemini-2.5-flash-preview-tts`
+- **Build Tool:** Vite
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Getting Started
 
-</div>
+### Prerequisites
+- Node.js installed
+- A Gemini API Key (from [Google AI Studio](https://aistudio.google.com/))
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/adhithyabairy-bit/adhi-stories-website.git
+   cd adhi-stories-website
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Create a `.env` file in the root and add your API key:
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## License
+MIT
